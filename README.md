@@ -35,3 +35,9 @@ Open src/fpga/ap_core.qpf in Quartus Prime Lite 23.1 with Cyclone V support. Aft
 ## Timing
 
 All constrained checks passed across four analyzed timing models. Worst setup slack was +0.337 ns and worst hold slack was +0.095 ns. Quartus reported 4 unconstrained input ports and 23 unconstrained output ports.
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
